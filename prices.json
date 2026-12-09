@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:48:30+08:00",
+  "updated_at": "2026-12-09T09:41:25+08:00",
   "fx": {
     "USD": 4.1415,
     "IDR": 0.000225,
@@ -10,9 +10,9 @@
       "code": "CPO",
       "name": "Crude Palm Oil (Local Delivered)",
       "market": "MY",
-      "price_myr": 4033.0,
-      "prev_myr": 4059.0,
-      "as_at": "2026-12-04",
+      "price_myr": 4022.5,
+      "prev_myr": 4033.0,
+      "as_at": "2026-12-07",
       "source": "MPOB"
     },
     {
@@ -46,18 +46,18 @@
       "code": "RBDOLEIN",
       "name": "RBD Palm Olein (Local Delivered)",
       "market": "MY",
-      "price_myr": 4292.5,
-      "prev_myr": 4300.5,
-      "as_at": "2026-12-04",
+      "price_myr": 4278.5,
+      "prev_myr": 4292.5,
+      "as_at": "2026-12-07",
       "source": "MPOB"
     },
     {
       "code": "RBDSTEARIN",
       "name": "RBD Palm Stearin (Local Delivered)",
       "market": "MY",
-      "price_myr": 4064.0,
-      "prev_myr": 4061.5,
-      "as_at": "2026-12-04",
+      "price_myr": 4055.0,
+      "prev_myr": 4064.0,
+      "as_at": "2026-12-07",
       "source": "MPOB"
     }
   ],
