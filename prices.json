@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:41:25+08:00",
+  "updated_at": "2026-12-09T09:42:50+08:00",
   "fx": {
     "USD": 4.1415,
     "IDR": 0.000225,
@@ -93,9 +93,9 @@
       "code": "PFAD_FOB",
       "name": "Palm Fatty Acid Distillate (FOB)",
       "market": "MY",
-      "price_usd": 960.0,
-      "prev_usd": 997.5,
-      "as_at": "2026-11-13",
+      "price_usd": 860.0,
+      "prev_usd": 960.0,
+      "as_at": "2026-12-07",
       "source": "MPOB"
     }
   ],
