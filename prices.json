@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T17:51:17+08:00",
+  "updated_at": "2026-12-16T17:56:24+08:00",
   "fx": {
     "USD": 4.1675,
     "IDR": 0.000227,
@@ -10,9 +10,9 @@
       "code": "CPO",
       "name": "Crude Palm Oil (Local Delivered)",
       "market": "MY",
-      "price_myr": 3977.5,
-      "prev_myr": 3931.5,
-      "as_at": "2026-12-11",
+      "price_myr": 4017.5,
+      "prev_myr": 3977.5,
+      "as_at": "2026-12-14",
       "source": "MPOB"
     },
     {
