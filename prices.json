@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T17:51:13+08:00",
+  "updated_at": "2026-12-18T09:48:33+08:00",
   "fx": {
-    "USD": 4.1675,
+    "USD": 4.1865,
     "IDR": 0.000227,
     "CNY": 0.6241
   },
@@ -20,44 +20,44 @@
       "name": "Palm Kernel (Ex-Mill)",
       "market": "MY",
       "price_myr": 3100.0,
-      "prev_myr": 3130.0,
-      "as_at": "2026-12-08",
+      "prev_myr": 3100.0,
+      "as_at": "2026-12-15",
       "source": "MPOB"
     },
     {
       "code": "CPKO",
       "name": "Crude Palm Kernel Oil (Local Delivered)",
       "market": "MY",
-      "price_myr": 6903.0,
-      "prev_myr": 6845.5,
-      "as_at": "2026-12-09",
+      "price_myr": 6936.5,
+      "prev_myr": 6903.0,
+      "as_at": "2026-12-16",
       "source": "MPOB"
     },
     {
       "code": "RBDPO",
       "name": "RBD Palm Oil (Local Delivered)",
       "market": "MY",
-      "price_myr": 4150.0,
-      "prev_myr": 4145.0,
-      "as_at": "2026-12-09",
+      "price_myr": 4367.0,
+      "prev_myr": 4150.0,
+      "as_at": "2026-12-15",
       "source": "MPOB"
     },
     {
       "code": "RBDOLEIN",
       "name": "RBD Palm Olein (Local Delivered)",
       "market": "MY",
-      "price_myr": 4227.5,
-      "prev_myr": 4206.0,
-      "as_at": "2026-12-09",
+      "price_myr": 4464.0,
+      "prev_myr": 4227.5,
+      "as_at": "2026-12-16",
       "source": "MPOB"
     },
     {
       "code": "RBDSTEARIN",
       "name": "RBD Palm Stearin (Local Delivered)",
       "market": "MY",
-      "price_myr": 4050.0,
-      "prev_myr": 3964.5,
-      "as_at": "2026-12-09",
+      "price_myr": 4200.0,
+      "prev_myr": 4050.0,
+      "as_at": "2026-12-16",
       "source": "MPOB"
     }
   ],
@@ -66,36 +66,36 @@
       "code": "RBDPO_FOB",
       "name": "RBD Palm Oil (FOB)",
       "market": "MY",
-      "price_usd": 990.0,
-      "prev_usd": 997.5,
-      "as_at": "2026-12-09",
+      "price_usd": 1020.0,
+      "prev_usd": 990.0,
+      "as_at": "2026-12-15",
       "source": "MPOB"
     },
     {
       "code": "RBDOLEIN_FOB",
       "name": "RBD Palm Olein (FOB)",
       "market": "MY",
-      "price_usd": 994.5,
-      "prev_usd": 990.0,
-      "as_at": "2026-12-09",
+      "price_usd": 1060.5,
+      "prev_usd": 994.5,
+      "as_at": "2026-12-16",
       "source": "MPOB"
     },
     {
       "code": "RBDSTEARIN_FOB",
       "name": "RBD Palm Stearin (FOB)",
       "market": "MY",
-      "price_usd": 944.5,
-      "prev_usd": 940.0,
-      "as_at": "2026-12-09",
+      "price_usd": 970.0,
+      "prev_usd": 944.5,
+      "as_at": "2026-12-15",
       "source": "MPOB"
     },
     {
       "code": "PFAD_FOB",
       "name": "Palm Fatty Acid Distillate (FOB)",
       "market": "MY",
-      "price_usd": 860.0,
-      "prev_usd": 960.0,
-      "as_at": "2026-12-07",
+      "price_usd": 885.0,
+      "prev_usd": 860.0,
+      "as_at": "2026-12-15",
       "source": "MPOB"
     }
   ],
